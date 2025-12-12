@@ -1,0 +1,60 @@
+# .gitignore para proyecto Alejandra Carrillo - Terapias Alternativas
+
+# Dependencias
+/node_modules
+/bootstrap
+/assets/bootstrap
+/package-lock.json
+/yarn.lock
+/assets/images
+/assets/fonts
+/assets/css/fonts
+# Entornos
+/.env
+/.env.local
+/.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+/.vscode
+/.idea
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/dist
+/build
+/assets/css/*.map
+/assets/scss/*.css
+
+# Cache
+.cache
+.sass-cache
+
+# Wordpress (si migras después)
+/wp-content/uploads/
+/wp-content/cache/
+
+# Sass compilation
+*.css.map
+
+# Archivos de desarrollo
+*.local.*
+config.local.*
+
+# Backup files
+*.backup
+*.bak
+
+# Temporary files
+tmp/
+temp/

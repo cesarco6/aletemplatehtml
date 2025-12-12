@@ -1,0 +1,12 @@
+// main.scss
+// 1. Incluir variables personalizadas ANTES de Bootstrap
+
+@import 'fonts';
+@import 'variables';
+
+
+// 2. Importar Bootstrap desde bootstrap
+@import "../bootstrap/scss/bootstrap";
+
+// Custom Styles
+@import "custom";

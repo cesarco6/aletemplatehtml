@@ -1,0 +1,692 @@
+// Custom Styles
+
+// Base Styles
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: 1.5;
+  color: $dark;
+  background-color: $light;
+  overflow-x: hidden;
+  font-weight: $font-weight-normal;
+}
+
+// Headings
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-family-titles;
+  font-weight: $font-weight-bold;
+  color: $dark;
+}
+
+// Text styling with single font
+strong,
+b {
+  font-weight: $font-weight-bold;
+}
+
+em,
+i {
+  font-style: italic;
+}
+
+.section-title {
+  position: relative;
+  padding-bottom: 1rem;
+  margin-bottom: 3rem;
+  font-family: $font-family-titles;
+  font-weight: $font-weight-bold;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, $primary, $secondary);
+    border-radius: 2px;
+  }
+
+  &.text-center::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+// Navigation
+.navbar {
+  background-color: rgba($white, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px rgba($dark, 0.1);
+  padding: 1rem 0;
+  transition: $transition-base;
+
+  &.scrolled {
+    padding: 0.5rem 0;
+    box-shadow: 0 4px 30px rgba($dark, 0.15);
+  }
+}
+
+.navbar-brand {
+  font-family: $font-family-special;
+  color: $primary !important;
+  font-weight: $font-weight-bold;
+  display: block;
+  line-height: 0.85rem;
+
+
+  &__title {
+    font-family: $font-family-special;
+    font-weight: $font-weight-normal;
+    color: $dark;
+    margin: 0;
+  }
+
+  &__text {
+    font-family: $font-family-special;
+    font-size: 1.5rem;
+    color: $primary;
+  }
+
+  &:hover {
+    color: darken($primary, 10%) !important;
+  }
+}
+
+/*.navbar-brand {
+  font-family: $font-family-special;
+  font-size: 1.8rem;
+  color: $primary !important;
+  font-weight: $font-weight-normal;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  background-color: $dark;
+  border-radius: 50%;
+  border: 2px solid $secondary;
+
+  & img {
+    max-width: 75%;
+    height: auto;
+    padding-top: 15px;
+  }
+
+  &:hover {
+    color: darken($primary, 10%) !important;
+  }
+}
+*/
+
+.navbar-toggler {
+  transition: all 2s ease;
+  /* duración de x segundo */
+}
+
+
+.nav-link {
+  font-family: $font-family-base;
+  font-weight: $font-weight-bold;
+  font-size: 1.5rem;
+  color: $dark !important;
+  padding: 0.5rem 1rem !important;
+  margin: 0 0.25rem;
+  border-radius: $border-radius;
+  transition: $transition-base;
+  position: relative;
+
+  &:hover {
+    color: $primary !important;
+    background-color: rgba($primary, 0.05);
+  }
+
+  &.active {
+    color: $primary !important;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 3px;
+      background: $secondary;
+      border-radius: 2px;
+    }
+  }
+}
+
+
+.btn-store {
+  background: linear-gradient(135deg, $secondary, lighten($secondary, 10%));
+  color: $dark !important;
+  font-weight: $font-weight-bold;
+  padding: 0.5rem 1.5rem !important;
+  border-radius: 25px;
+  margin-left: 0.5rem;
+  font-family: $font-family-base;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $box-shadow-lg;
+  }
+}
+
+// Hero Section
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgba($light, 0.9), rgba($white, 0.9));
+  display: flex;
+  align-items: center;
+  padding-top: 5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-family: $font-family-titles;
+  font-size: 2.75rem;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+
+  background: linear-gradient(135deg, $primary, $secondary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-family: $font-family-base;
+  font-size: 1.15rem;
+  color: lighten($dark, 10%);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  font-weight: $font-weight-normal;
+  text-align: justify;
+}
+
+
+// Buttons
+
+.btn {
+  font-family: $font-family-base;
+  font-weight: $font-weight-bold;
+  font-size: 1.25rem;
+  border-radius: 50px;
+  padding: 0.75rem 2rem;
+  transition: $transition-base;
+
+  &-primary {
+    background: linear-gradient(135deg, $primary, darken($primary, 10%));
+    border: none;
+    color: $light;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: $box-shadow-lg;
+    }
+  }
+
+  &-outline-primary {
+    border-width: 2px;
+
+    &:hover {
+      background: $primary;
+      border-color: $primary;
+    }
+  }
+}
+
+// Therapy Cards
+.therapy-card {
+  background: $white;
+  border-radius: $border-radius-lg;
+  padding: 2rem;
+  height: 100%;
+  box-shadow: $box-shadow;
+  transition: $transition-base;
+  border: 1px solid rgba($dark, 0.1);
+  text-align: center;
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: $box-shadow-lg;
+    border-color: $primary;
+  }
+}
+
+.therapy-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, $primary, $secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $white;
+  font-size: 2rem;
+  box-shadow: 0 4px 15px rgba($primary, 0.3);
+}
+
+.therapy-title {
+  font-family: $font-family-titles;
+  font-size: 1.5rem;
+  font-weight: $font-weight-bold;
+  margin-bottom: 1rem;
+  color: $dark;
+}
+
+.therapy-description {
+  font-family: $font-family-base;
+  color: lighten($dark, 30%);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  font-weight: $font-weight-normal;
+}
+
+.therapy-benefits {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  text-align: left;
+
+  li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: lighten($dark, 20%);
+    font-family: $font-family-base;
+    font-weight: $font-weight-normal;
+
+    &::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: $primary;
+      font-weight: $font-weight-bold;
+    }
+  }
+}
+
+// Testimonial Cards
+.testimonial-card {
+  background: $white;
+  border-radius: $border-radius-lg;
+  padding: 2rem;
+  height: 100%;
+  box-shadow: $box-shadow;
+  border-left: 4px solid $secondary;
+  position: relative;
+
+  &::before {
+    content: '"';
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-family: $font-family-special;
+    font-size: 4rem;
+    color: rgba($secondary, 0.2);
+    line-height: 1;
+  }
+}
+
+.testimonial-text {
+  font-family: $font-family-special;
+  font-style: italic;
+  color: lighten($dark, 20%);
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+  font-weight: $font-weight-normal;
+  text-align: justify;
+}
+
+.client-info {
+  h6 {
+    font-family: $font-family-base;
+    color: $dark;
+    margin-bottom: 0.25rem;
+    font-weight: $font-weight-bold;
+  }
+
+  p {
+    font-family: $font-family-base;
+    color: lighten($dark, 30%);
+    font-size: 0.9rem;
+    margin: 0;
+    font-weight: $font-weight-normal;
+  }
+}
+
+// About Section
+.about-section {
+  background: $white;
+  position: relative;
+
+  .about-image {
+    img {
+      border-radius: $border-radius-xl;
+      box-shadow: $box-shadow-lg;
+      transition: $transition-base;
+
+      &:hover {
+        transform: scale(1.02);
+      }
+    }
+  }
+
+  .credentials {
+    .credential-item {
+      background: rgba($light, 0.5);
+      padding: 1rem;
+      border-radius: $border-radius;
+      border-left: 4px solid $primary;
+      margin-bottom: 1rem;
+
+      h5 {
+        font-family: $font-family-base;
+        color: $primary;
+        margin-bottom: 0.25rem;
+        font-weight: $font-weight-bold;
+
+        i {
+          color: $secondary;
+        }
+      }
+
+      p {
+        font-family: $font-family-base;
+        color: lighten($dark, 30%);
+        margin: 0;
+        font-weight: $font-weight-normal;
+      }
+    }
+  }
+}
+
+// Contact Section
+.contact-section {
+  background: linear-gradient(135deg, $light 0%, lighten($light, 2%) 100%);
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+
+  i {
+    color: $primary;
+    font-size: 1.25rem;
+    margin-right: 1rem;
+    margin-top: 0.25rem;
+  }
+
+  h6 {
+    font-family: $font-family-base;
+    color: $dark;
+    margin-bottom: 0.25rem;
+    font-weight: $font-weight-bold;
+  }
+
+  p {
+    font-family: $font-family-base;
+    color: lighten($dark, 20%);
+    margin: 0;
+    font-weight: $font-weight-normal;
+  }
+}
+
+.contact-form {
+  background: $white;
+  padding: 2rem;
+  border-radius: $border-radius-lg;
+  box-shadow: $box-shadow;
+
+  h4 {
+    font-family: $font-family-titles;
+    color: $dark;
+    margin-bottom: 1.5rem;
+    font-weight: $font-weight-bold;
+  }
+
+  .form-control {
+    border: 2px solid rgba($dark, 0.1);
+    border-radius: $border-radius;
+    padding: 0.75rem 1rem;
+    font-family: $font-family-base;
+    transition: $transition-base;
+    font-weight: $font-weight-normal;
+
+    &:focus {
+      border-color: $primary;
+      box-shadow: 0 0 0 0.25rem rgba($primary, 0.25);
+    }
+  }
+}
+
+// Store Section
+.store-section {
+  background: $white;
+}
+
+.store-category {
+  background: $white;
+  border-radius: $border-radius-lg;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: $box-shadow;
+  transition: $transition-base;
+  height: 100%;
+  border: 2px solid transparent;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $box-shadow-lg;
+    border-color: $primary;
+  }
+}
+
+.category-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, $secondary, lighten($secondary, 10%));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $dark;
+  font-size: 1.75rem;
+  box-shadow: 0 4px 10px rgba($secondary, 0.3);
+}
+
+// Footer
+.footer-section {
+  background: $dark;
+  color: $white;
+  padding: 3rem 0 1rem;
+
+  .footer-title {
+    font-family: $font-family-special;
+    color: $secondary;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: $font-weight-normal;
+    text-align: center;
+  }
+
+  h5 {
+    font-family: $font-family-titles;
+    color: $white;
+    margin-bottom: 1rem;
+    font-weight: $font-weight-bold;
+  }
+
+  .footer-text {
+    font-family: $font-family-base;
+    color: rgba($white, 0.7);
+    margin-bottom: 1.5rem;
+    font-weight: $font-weight-normal;
+    text-align: justify;
+  }
+
+  .footer-links {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 0.5rem;
+
+      a {
+        color: rgba($white, 0.7);
+        text-decoration: none;
+        transition: $transition-base;
+        font-family: $font-family-base;
+        font-weight: $font-weight-normal;
+
+        &:hover {
+          color: $secondary;
+          padding-left: 5px;
+        }
+      }
+
+      &:not(a) {
+        color: rgba($white, 0.7);
+        font-family: $font-family-base;
+        font-weight: $font-weight-normal;
+      }
+    }
+  }
+
+  .contact-info {
+    list-style: none;
+    padding: 0;
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      color: rgba($white, 0.7);
+      font-family: $font-family-base;
+      font-weight: $font-weight-normal;
+
+      i {
+        color: $secondary;
+        margin-right: 1rem;
+        margin-top: 0.25rem;
+      }
+    }
+  }
+}
+
+.social-links {
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba($secondary, 0.5);
+    border-radius: 50%;
+    color: $white;
+    margin-right: 0.5rem;
+    transition: $transition-base;
+
+    &:hover {
+      background: $primary;
+      transform: translateY(-3px);
+      color: $white;
+    }
+  }
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba($white, 0.1);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+  font-family: $font-family-base;
+  font-weight: $font-weight-normal;
+
+  .footer-link {
+    color: rgba($white, 0.7);
+    text-decoration: none;
+    transition: $transition-base;
+
+    &:hover {
+      color: $secondary;
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-animation {
+    height: 300px;
+
+    .energy-circle {
+      width: 200px;
+      height: 200px;
+    }
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    padding: 1rem 0;
+
+    .nav-link {
+      margin: 0.25rem 0;
+    }
+
+    .btn-store {
+      margin: 1rem 0 0 0;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    .btn {
+      width: 100%;
+      margin-bottom: 1rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .therapy-card,
+  .testimonial-card,
+  .store-category {
+    padding: 1.5rem;
+  }
+}

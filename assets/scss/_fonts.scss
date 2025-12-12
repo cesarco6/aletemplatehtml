@@ -1,0 +1,41 @@
+@font-face {
+  font-family: 'black_jackregular';
+  src: url('../fonts/blackjack-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'cuprumregular';
+  src: url('../fonts/Cuprum-Regular-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'caviar_dreamsregular';
+  src: url('../fonts/CaviarDreams-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+// Variables para las familias de fuentes
+$font-family-special: 'black_jackregular', cursive;
+$font-family-titles: 'cuprumregular', sans-serif;
+$font-family-base: 'caviar_dreamsregular', sans-serif;
+
+// Clases de utilidad para las fuentes
+.font-special {
+  font-family: $font-family-special;
+}
+
+.font-title {
+  font-family: $font-family-titles;
+}
+
+.font-content {
+  font-family: $font-family-base;
+}

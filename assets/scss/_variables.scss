@@ -1,0 +1,92 @@
+// Colors
+$primary: #F22426;
+$secondary: #FBCD2E;
+$dark: #2A2C35;
+$light: #F5F9FE;
+$white: #ffffff;
+
+// Bootstrap Variables Override
+$primary: $primary;
+$secondary: $secondary;
+$dark: $dark;
+$light: $light;
+
+// Font Weights (ya que solo tenemos una variante)
+$font-weight-normal: 400;
+$font-weight-bold: 700;
+$font-weight-bolder: 900;
+
+// Theme Colors
+$theme-colors: (
+  "primary": $primary,
+  "secondary": $secondary,
+  "dark": $dark,
+  "light": $light,
+  "white": $white
+);
+
+// Spacing
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3,
+  6: $spacer * 4.5,
+  7: $spacer * 6,
+  8: $spacer * 7.5
+);
+
+// Border Radius
+$border-radius: 0.75rem;
+$border-radius-sm: 0.5rem;
+$border-radius-lg: 1rem;
+$border-radius-xl: 1.5rem;
+
+// Transitions
+$transition-base: all 0.3s ease;
+$transition-fade: opacity 0.15s linear;
+$transition-collapse: height 0.35s ease;
+
+// Shadows
+$box-shadow: 0 0.5rem 1rem rgba($dark, 0.15);
+$box-shadow-sm: 0 0.125rem 0.25rem rgba($dark, 0.075);
+$box-shadow-lg: 0 1rem 3rem rgba($dark, 0.175);
+$box-shadow-inset: inset 0 1px 2px rgba($dark, 0.075);
+
+// Typography - Las fuentes ahora vienen de _fonts.scss
+$font-size-base: 1rem;
+$h1-font-size: $font-size-base * 3;
+$h2-font-size: $font-size-base * 2.5;
+$h3-font-size: $font-size-base * 2;
+$h4-font-size: $font-size-base * 1.75;
+$h5-font-size: $font-size-base * 1.5;
+$h6-font-size: $font-size-base * 1.25;
+
+$headings-margin-bottom: $spacer * 1.5;
+$headings-line-height: 1.2;
+
+// Para tener bold e italic con las fuentes regulares
+$headings-font-weight: 700;
+$font-weight-base: 400;
+
+// Grid Breakpoints
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
+
+// Container Max Widths
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1320px
+);
